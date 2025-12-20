@@ -4,7 +4,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\EventoController;
 use App\Http\Controllers\PonenteController;
-
+use App\Http\Controllers\AsistenteController;
 /* Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:api'); */
@@ -30,4 +30,15 @@ Route::post('/ponentes', [PonenteController::class, 'store']);
 Route::put('/ponentes/{asistente}', [PonenteController::class, 'update']);
 // Eliminar un ponente específico
 Route::delete('/ponentes/{id}', [PonenteController::class, 'destroy']);
+
+//Rutas para Asistentes
+Route::get('/asistentes', [AsistenteController::class, 'index']);
+// Recuperar un ponente específico
+Route::get('/asistentes/{id}', [AsistenteController::class, 'show']);
+// Almacenar un ponente nuevo
+Route::post('/asistentes', [AsistenteController::class, 'store']);
+// Actualizar un ponente específico
+Route::put('/asistentes/{asistente}', [AsistenteController::class, 'update']);
+// Eliminar un ponente específico
+Route::delete('/asistentes/{id}', [AsistenteController::class, 'destroy']);
 
