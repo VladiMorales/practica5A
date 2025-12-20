@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\EventoController;
+use App\Http\Controllers\PonenteController;
 
 /* Route::get('/user', function (Request $request) {
     return $request->user();
@@ -18,4 +19,15 @@ Route::post('/eventos', [EventoController::class, 'store']);
 Route::put('/eventos/{evento}', [EventoController::class, 'update']);
 // Eliminar un evento específico
 Route::delete('/eventos/{id}', [EventoController::class, 'destroy']);
+
+//Rutas para Ponentes
+Route::get('/ponentes', [PonenteController::class, 'index']);
+// Recuperar un ponente específico
+Route::get('/ponentes/{id}', [PonenteController::class, 'show']);
+// Almacenar un ponente nuevo
+Route::post('/ponentes', [PonenteController::class, 'store']);
+// Actualizar un ponente específico
+Route::put('/ponentes/{asistente}', [PonenteController::class, 'update']);
+// Eliminar un ponente específico
+Route::delete('/ponentes/{id}', [PonenteController::class, 'destroy']);
 
